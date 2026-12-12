@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liquid tek | טבלייה אחת. כוס מים.</title>
+<meta name="claude:search" content="Hebrew right-to-left online store for Liquid tek effervescent tablets: AeroSpark, HydroCore, ChronoGlow, OmniVital, SilkDrop and a full-series bundle. Shoppers filter by category, open a product page, pick a pack size and pay by credit card on a secure payment page. Clean minimal e-commerce look with a navy header, a split photo hero and light product cards, similar to a Shopify dropshipping storefront.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0e1f33; --ink-2:#44546a; --muted:#7f8b9a; --line:#e2e8ee;
+  --bg:#ffffff; --soft:#f1f5f8; --card:#eef3f7; --wood:#16878b; --accent:#5ad1d3;
+  --dark:#0e1f33; --green:#25d366; --radius:14px;
+  --sans:'Heebo',system-ui,-apple-system,"Segoe UI",sans-serif; --display:'Jost','Heebo',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+
+.announce{background:var(--soft);color:var(--ink-2);font-size:13px;text-align:center;padding:9px 16px}
+header{position:sticky;top:0;z-index:40;background:var(--dark);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-weight:800;font-size:25px;letter-spacing:-.01em;direction:ltr;white-space:nowrap}
+.logo span{color:var(--accent);font-weight:400}
+.links{display:flex;gap:34px;font-size:15px;color:#cfd8e2}
+.links a:hover{color:#fff}
+.icons{display:flex;align-items:center;gap:20px}
+.icons button,.icons a{position:relative;display:grid;place-items:center;width:28px;height:28px;color:#fff}
+.icons svg{width:21px;height:21px}
+.count{position:absolute;top:-6px;left:-8px;min-width:18px;height:18px;border-radius:9px;background:var(--accent);color:var(--dark);font-size:11px;font-weight:700;display:grid;place-items:center;padding:0 5px;transform:scale(0);transition:transform .2s}
+.count.on{transform:scale(1)}
+.icons .burger{display:none}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 106px)}
+.hero-photo{position:relative;background:#cfdbe4 url(img/hero-photo.jpg) center/cover no-repeat;color:#fff;padding:64px 56px;display:flex;flex-direction:column}
+.hero-photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,31,51,.92) 0%,rgba(14,31,51,.6) 38%,rgba(14,31,51,0) 64%)}
+.hero-photo>*{position:relative}
+.hero h1{font-size:clamp(40px,5vw,66px);line-height:1.05;font-weight:300;letter-spacing:-.02em}
+.hero h1 b{font-weight:800}
+.hero p{margin-top:18px;max-width:420px;font-size:17px;color:#e3eaf1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;border-radius:10px;font-weight:700;font-size:15px;transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-light{background:#fff;color:var(--ink);margin-top:30px;align-self:flex-start}
+.btn-dark{background:var(--dark);color:#fff}
+.btn-dark:hover{background:#000}
+.hero-side{background:var(--soft);padding:56px 48px;display:flex;flex-direction:column}
+.side-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:26px}
+.side-head h2{font-size:24px;font-weight:700}
+.view{white-space:nowrap;font-size:15px;font-weight:500;display:inline-flex;gap:6px;align-items:center}
+.view:hover{color:var(--wood)}
+.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.mini-grid .desc{display:none}
+.mini-grid .card .ph{aspect-ratio:1/.86}
+.goal{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:border-color .2s}
+.goal:hover{border-color:var(--ink)}
+.goal .ph{aspect-ratio:1/.8;overflow:hidden;background:var(--card)}
+.goal .ph img{width:100%;height:100%;object-fit:cover;object-position:center 40%;transition:transform .5s}
+.goal:hover .ph img{transform:scale(1.04)}
+.goal div{padding:12px 14px}
+.goal b{display:block;font-size:16px}
+.goal small{color:var(--muted);font-size:13.5px}
+
+/* card */
+.card{display:flex;flex-direction:column}
+.card .ph{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;aspect-ratio:1/2;cursor:pointer}
+.card .ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%;transition:transform .5s ease}
+.card .ph img[src$='banner.jpg'],.goal .ph img[src$='banner.jpg']{object-fit:contain;background:#eef2f6}
+.card:hover .ph img{transform:scale(1.04)}
+.badge{position:absolute;top:12px;right:12px;z-index:1;background:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-left:6px;vertical-align:middle}
+.card h3{margin-top:14px;font-size:17px;font-weight:700;line-height:1.3;cursor:pointer}
+.card h3:hover{color:var(--wood)}
+.card .tag{font-size:13.5px;color:var(--muted);margin-top:2px}
+.card .desc{font-size:14px;color:var(--ink-2);margin-top:6px;min-height:42px}
+.price{margin-top:10px;font-weight:800;font-size:18px;margin-bottom:14px}
+.price s{font-weight:500;color:var(--muted);font-size:14px;margin-inline-start:8px}
+.add{margin-top:auto;background:var(--dark);color:#fff;border-radius:8px;padding:11px;font-weight:700;font-size:15px;transition:background .2s}
+.add:hover{background:#000}
+.add.done{background:var(--wood)}
+
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#f8fafc}
+.trust .wrap{display:flex;justify-content:center;gap:56px;padding-top:22px;padding-bottom:22px;flex-wrap:wrap;font-size:15px;color:var(--ink-2)}
+.trust span{display:inline-flex;gap:10px;align-items:center}
+.trust svg{width:20px;height:20px}
+
+/* banner */
+.banner{position:relative;margin:96px auto 0;max-width:1240px;padding:0 32px}
+.banner-in{position:relative;border-radius:22px;overflow:hidden;background:#dfe7ee}
+.banner img{width:100%;height:360px;object-fit:cover;object-position:center 55%}
+.banner-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;background:linear-gradient(0deg,rgba(14,31,51,.45),rgba(14,31,51,.62))}
+.banner-text h2{font-family:var(--display);font-weight:400;letter-spacing:.42em;font-size:clamp(24px,4.4vw,54px);padding-left:.42em;direction:ltr}
+.banner-text p{letter-spacing:.2em;font-size:14px;margin-top:14px}
+.ghost{margin-top:26px;border:1px solid rgba(255,255,255,.85);color:#fff;padding:10px 24px;font-size:14px;letter-spacing:.1em;border-radius:2px;transition:background .2s,color .2s}
+.ghost:hover{background:#fff;color:var(--ink)}
+
+/* how */
+.how{padding:96px 0 0}
+.how .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.08em;color:var(--wood);font-weight:700}
+.how h2,.story h2{font-size:36px;letter-spacing:-.02em;line-height:1.15;margin-top:8px}
+.how p{color:var(--ink-2);margin-top:16px;font-size:16.5px;max-width:460px}
+.how ul{list-style:none;margin-top:24px;display:grid;gap:12px}
+.how li{display:flex;gap:12px;align-items:center;font-size:15.5px}
+.how li b{width:30px;height:30px;flex:none;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:13px;color:var(--wood)}
+.how-img{border-radius:22px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 30px 60px -30px rgba(14,31,51,.35)}
+.how-img img{width:100%;height:100%;object-fit:cover}
+
+/* shop */
+section.shop{padding:96px 0 40px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.sec-head h2{font-size:34px;font-weight:800;letter-spacing:-.02em;margin-top:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:8px 16px;border-radius:20px;border:1px solid var(--line);font-size:14.5px;color:var(--ink-2);transition:all .2s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+
+/* story */
+.story{margin-top:80px;background:var(--soft)}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding-top:88px;padding-bottom:88px}
+.story p{color:var(--ink-2);margin-top:18px;font-size:16.5px;max-width:480px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.facts b{display:block;font-size:28px;font-weight:800}
+.facts span{font-size:13.5px;color:var(--muted)}
+.story-img{border-radius:20px;overflow:hidden;aspect-ratio:4/5;width:100%;max-width:420px;justify-self:center;background:url(img/story.jpg) center/cover}
+
+.news{padding:88px 0;text-align:center}
+.news h2{font-size:30px;letter-spacing:-.02em}
+.news p{color:var(--ink-2);margin:10px 0 26px}
+
+footer{background:var(--dark);color:#b7c3d0;font-size:14.5px}
+footer .wrap{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-top:64px;padding-bottom:48px}
+footer h4{color:#fff;font-size:15px;margin-bottom:14px;font-weight:700}
+footer li{list-style:none;margin:8px 0}
+footer a:hover{color:#fff}
+.legal{border-top:1px solid #22344b;text-align:center;padding:20px;font-size:13px;color:#7f8b9a}
+
+/* cart */
+.veil{position:fixed;inset:0;background:rgba(5,12,22,.4);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60}
+.drawer{position:fixed;top:0;left:0;height:100%;width:min(420px,100%);background:#fff;z-index:70;transform:translateX(-100%);transition:transform .3s ease;display:flex;flex-direction:column}
+.cart-open .veil{opacity:1;pointer-events:auto}
+.cart-open .drawer{transform:none}
+.d-head{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.d-head h3{font-size:19px}
+.d-body{flex:1;overflow:auto;padding:8px 24px}
+.line{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.line img{width:64px;height:100px;border-radius:10px;object-fit:cover;object-position:center 30%;background:var(--card)}
+.line h5{font-size:15px;font-weight:700;line-height:1.3}
+.line small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:8px;margin-top:8px}
+.qty button{width:28px;height:28px}
+.qty span{min-width:22px;text-align:center;font-size:14px}
+.rm{font-size:12.5px;color:var(--muted);text-decoration:underline;margin-top:6px;display:block}
+.empty{text-align:center;color:var(--muted);padding:60px 0}
+.d-foot{padding:20px 24px;border-top:1px solid var(--line);display:grid;gap:10px}
+.sub{display:flex;justify-content:space-between;font-weight:800;font-size:17px}
+.note{font-size:13px;color:var(--ink-2)}
+.input{border:1px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit;font-size:16px;outline:none;background:#fff;width:100%}
+.input:focus{border-color:var(--ink)}
+.pay-l{font-weight:700;font-size:14.5px;margin-top:4px}
+.pays{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.payo{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:46px;font-size:14.5px;font-weight:600;text-align:start}
+.payo i{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);flex:none}
+.payo small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.payo.on{border-color:var(--ink);background:var(--soft)}
+.payo.on i{border:5px solid var(--ink)}
+.lock{display:flex;gap:6px;align-items:center;justify-content:center;font-size:12.5px;color:var(--muted)}
+.lock svg{width:14px;height:14px}
+.or{font-size:13px;color:var(--muted);text-align:center}
+.payerr{color:#c0392b;font-size:13.5px;font-weight:600;min-height:0}
+
+/* product page */
+.pv{position:fixed;inset:0;z-index:50;background:#fff;overflow:auto;display:none}
+.pv.on{display:block}
+.pv-top{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:2}
+.pv-top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.back{font-weight:500;font-size:15px;display:inline-flex;gap:8px;align-items:center}
+.pv-main{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;padding-top:36px;padding-bottom:64px}
+.gal-main{border-radius:18px;overflow:hidden;background:#f3f6f9;aspect-ratio:4/5;max-height:80vh;width:100%;border:1px solid var(--line)}
+.gal-main img{width:100%;height:100%;object-fit:contain}
+.gal-main:has(img[src$='banner.jpg']){aspect-ratio:auto}
+.gal-main:has(img[src$='banner.jpg']) img{height:auto}
+.thumbs{display:flex;gap:12px;margin-top:12px}
+.thumbs button{width:84px;height:84px;border-radius:12px;overflow:hidden;border:2px solid transparent;background:var(--card)}
+.thumbs button.on{border-color:var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.crumb{font-size:13.5px;color:var(--muted)}
+.pv h1{font-size:34px;letter-spacing:-.02em;line-height:1.15;margin-top:8px;direction:ltr;text-align:right}
+.pv .sub-t{font-size:17px;color:var(--wood);font-weight:600;margin-top:4px}
+.pv .price{font-size:26px;margin-top:16px;margin-bottom:0}
+.pv .lead{color:var(--ink-2);margin-top:14px;font-size:16.5px}
+.opt{margin-top:22px}
+.opt-l{font-weight:700;font-size:14.5px;margin-bottom:10px;display:flex;justify-content:space-between;gap:10px}
+.opt-l span{color:var(--muted);font-weight:500}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pack{padding:12px 8px;border-radius:10px;border:1px solid var(--line);font-size:14px;text-align:center;line-height:1.3}
+.pack b{display:block;font-size:15px}
+.pack em{display:block;font-style:normal;color:var(--wood);font-weight:700;font-size:12.5px;margin-top:2px}
+.pack:hover{border-color:var(--ink)}
+.pack.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pack.on em{color:var(--accent)}
+.buy{display:flex;gap:12px;margin-top:26px}
+.buy .qty{margin:0;height:50px}
+.buy .qty button{width:42px;height:48px;font-size:18px}
+.buy .add{flex:1;margin:0;height:50px;font-size:16px}
+.perks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:18px}
+.perks div{background:var(--soft);border-radius:12px;padding:12px;font-size:13px;color:var(--ink-2);text-align:center}
+.perks b{display:block;color:var(--ink);font-size:14px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details:first-of-type{margin-top:26px;border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:20px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--ink-2);margin-top:10px;font-size:15px}
+.related{padding-bottom:80px}
+.related h2{font-size:26px;margin-bottom:24px}
+
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,120px);background:var(--dark);color:#fff;padding:12px 20px;border-radius:10px;font-size:14.5px;z-index:80;transition:transform .3s,visibility .3s;visibility:hidden}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+
+.mobile-menu{display:none;background:var(--dark);border-top:1px solid #22344b}
+.mobile-menu.on{display:block}
+.mobile-menu a{display:block;padding:14px 16px;color:#cfd8e2;border-bottom:1px solid #1b2e45}
+
+@media (max-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}.hero-side{padding:44px 28px}}
+@media (max-width:860px){
+  .wrap{padding:0 16px}
+  .links{display:none}
+  .icons .burger{display:grid}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-photo{min-height:520px;padding:44px 24px}
+  .hero-side{padding:40px 16px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:18px}
+  .mini-grid{gap:16px}
+  .banner{padding:0 16px;margin-top:64px}
+  .banner img{height:300px}
+  .how .wrap,.pv-main{grid-template-columns:1fr;gap:32px}
+  .how{padding-top:64px}
+  .story .wrap{grid-template-columns:1fr;gap:36px;padding-top:64px;padding-bottom:64px}
+  .pv h1{font-size:28px}
+  footer .wrap{grid-template-columns:1fr 1fr}
+  .trust .wrap{gap:14px 28px}
+}
+@media (max-width:480px){.card h3{font-size:15px}.card .desc{display:none}.perks{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="announce" id="announce">משלוח חינם בהזמנה מעל 150₪ · 3 שפופרות ב-15% הנחה · תשלום מאובטח באשראי</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">Liquid <span>tek</span></a>
+    <nav class="links">
+      <a href="#shop">חנות</a>
+      <a href="#collection">הסדרה</a>
+      <a href="#how">איך זה עובד</a>
+      <a href="#about">עלינו</a>
+      <a href="#help">עזרה</a>
+    </nav>
+    <div class="icons">
+      <a href="#shop" aria-label="חנות"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+      <button aria-label="סל קניות" id="cartBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="count" id="count">0</span></button>
+      <button class="burger" id="burger" aria-label="תפריט"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#shop">חנות</a><a href="#collection">הסדרה</a><a href="#how">איך זה עובד</a><a href="#about">עלינו</a><a href="#help">עזרה</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-photo">
+    <h1>טבלייה קטנה.<br><b>שינוי גדול.</b></h1>
+    <p>טבלייה אחת בכוס מים. בוחרים מוצר, והוא הופך למשקה.</p>
+    <a href="#shop" class="btn btn-light">לכל המוצרים <span>←</span></a>
+  </div>
+  <div class="hero-side">
+    <div class="side-head">
+      <h2>בחרו לפי מטרה</h2>
+      <a href="#shop" class="view">לכל המוצרים <span>←</span></a>
+    </div>
+    <div class="mini-grid" id="featured"></div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 6h11v10H2zM13 10h4l3 3v3h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>משלוח חינם מעל 150₪</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg>טבלייה אחת, כוס אחת</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>תשלום מאובטח בכרטיס אשראי</span>
+  </div>
+</div>
+
+<div class="banner" id="collection">
+  <div class="banner-in">
+    <img src="img/banner.jpg" alt="חמשת מוצרי Liquid tek ליד כוסות מים מבעבעות">
+    <div class="banner-text">
+      <h2>LIQUID TEK</h2>
+      <p>אנרגיה · הידרציה · ויטמינים · יופי</p>
+      <a href="#shop" class="ghost">לקנייה</a>
+    </div>
+  </div>
+</div>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">איך זה עובד</div>
+      <h2>מפילים לכוס.<br>שותים. זהו.</h2>
+      <p>בלי אבקות ובלי שייקר. כל שפופרת בצבע משלה, כדי שתדעו מה לקחת בבוקר, לפני אימון או בסוף היום.</p>
+      <ul>
+        <li><b>1</b>בוחרים מוצר וכמה שפופרות רוצים</li>
+        <li><b>2</b>משלמים בכרטיס אשראי בעמוד תשלום מאובטח</li>
+        <li><b>3</b>ההזמנה יוצאת אליכם, ואנחנו מעדכנים בכל שלב</li>
+      </ul>
+      <a href="#shop" class="btn btn-dark" style="margin-top:28px">לחנות <span>←</span></a>
+    </div>
+    <div class="how-img"><img src="img/how.jpg" alt="שפופרות AeroSpark, HydroCore ו-ChronoGlow ליד כוסות מים מבעבעות"></div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">החנות</div>
+        <h2>כל המוצרים</h2>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="story" id="about">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">עלינו</div>
+      <h2>משקה טוב<br>מתחיל בטבלייה.</h2>
+      <p>Liquid tek נולדה מתוך רצון לעשות את זה פשוט: טבלייה אחת, כוס מים אחת, ומשקה עם טעם. חמישה מוצרים, כל אחד לרגע אחר ביום.</p>
+      <div class="facts">
+        <div><b>5</b><span>מוצרים בסדרה</span></div>
+        <div><b>1</b><span>טבלייה לכוס</span></div>
+        <div><b>30 שנ׳</b><span>עד שהמשקה מוכן</span></div>
+      </div>
+    </div>
+    <div class="story-img" role="img" aria-label="שפופרות OmniVital ו-SilkDrop"></div>
+  </div>
+</section>
+
+<section class="news">
+  <div class="wrap">
+    <h2>לא בטוחים מה מתאים לכם?</h2>
+    <p>מארז הסדרה כולל שפופרת אחת מכל מוצר, כדי לטעום הכול ולמצוא את המועדף.</p>
+    <a href="#p-bundle" class="btn btn-dark">למארז הסדרה <span>←</span></a>
+  </div>
+</section>
+
+<footer id="help">
+  <div class="wrap">
+    <div>
+      <div class="logo" style="color:#fff">Liquid <span>tek</span></div>
+      <p style="margin-top:14px;max-width:280px">טבלייה אחת. כוס מים. AeroSpark, HydroCore, ChronoGlow, OmniVital ו-SilkDrop.</p>
+    </div>
+    <div><h4>חנות</h4><ul id="fCats"></ul></div>
+    <div><h4>עזרה</h4><ul><li><a href="#faq-ship" data-faq>משלוחים</a></li><li><a href="#faq-pay" data-faq>תשלום</a></li></ul></div>
+    <div><h4>עקבו אחרינו</h4><ul><li><a href="#" id="igLink" target="_blank" rel="noopener">אינסטגרם</a></li><li><a href="#" id="tkLink" target="_blank" rel="noopener">טיקטוק</a></li></ul></div>
+  </div>
+  <div class="legal">© <span id="yr"></span> Liquid tek. כל הזכויות שמורות.</div>
+</footer>
+
+
+<div class="veil" id="veil"></div>
+<aside class="drawer" aria-label="סל קניות">
+  <div class="d-head"><h3>הסל שלך</h3><button id="closeCart" aria-label="סגירה" style="font-size:26px;line-height:1">×</button></div>
+  <div class="d-body" id="lines"></div>
+  <div class="d-foot" id="dFoot">
+    <div class="sub"><span>סה״כ</span><span id="subtotal">0₪</span></div>
+    <div class="note" id="shipNote"></div>
+    <div class="payo on"><i></i><span>כרטיס אשראי<small>ויזה · מאסטרקארד · אמריקן אקספרס · דיינרס</small></span></div>
+    <a class="btn btn-dark" id="payBtn" href="#" target="_blank" rel="noopener">לתשלום מאובטח <span id="payAmt"></span></a>
+    <div class="payerr" id="payErr"></div>
+    <div class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>התשלום מתבצע בעמוד המאובטח של חברת הסליקה</div>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<div class="pv" id="pv" role="dialog" aria-label="פרטי מוצר">
+  <div class="pv-top"><div class="wrap">
+    <a href="#shop" class="back">→ חזרה לחנות</a>
+    <a href="#shop" class="logo" style="font-size:21px">Liquid <span>tek</span></a>
+    <button class="back" id="pvCart">סל (<span id="pvCount">0</span>)</button>
+  </div></div>
+  <div class="wrap pv-main" id="pvMain"></div>
+  <div class="wrap related"><h2>אולי יעניין אותך גם</h2><div class="grid" id="related"></div></div>
+</div>
+
+<script>
+{
+/* ===== הגדרות – לשנות כאן ===== */
+const CONFIG={
+  freeShip:150,              // משלוח חינם מעל סכום זה
+  shipFee:25,                // דמי משלוח מתחת לסכום
+  shipping:"משלוח חינם בהזמנה מעל 150₪, ומתחת לזה 25₪. זמן אספקה משוער: 2–4 שבועות. נעדכן אתכם בכל שלב.",
+  instagram:"#", tiktok:"#",
+  /* קישור לעמוד התשלום בכרטיס אשראי מחברת הסליקה (Grow / Cardcom / PayPlus / Tranzila / Stripe Payment Link).
+     {amount} מוחלף אוטומטית בסכום ההזמנה, {items} בתיאור הפריטים */
+  payLink:""
+};
+/* חבילות: מספר שפופרות והנחה */
+const PACKS=[{n:1,off:0,label:"שפופרת אחת"},{n:3,off:.15,label:"3 שפופרות"},{n:6,off:.25,label:"6 שפופרות"}];
+const CATS={sport:"ספורט ואנרגיה",daily:"בריאות יומיומית",beauty:"יופי",bundle:"מארזים"};
+const GOAL_IMG={sport:"hydro.jpg",daily:"omni.jpg",beauty:"silk.jpg",bundle:"banner.jpg"};
+const PRODUCTS=[
+ {id:"aerospark",cat:"sport",name:"AeroSpark",sub:"קדם-אימון",desc:"משקה מבעבע לפני האימון.",flav:"פירות אדומים",color:"#e8452c",img:"aero.jpg",price:49,badge:"הכי נמכר",featured:1,
+  lead:"טבלייה מבעבעת לפני האימון. מפילים לכוס מים קרים כחצי שעה לפני שיוצאים, ושותים.",feat:["טעם פירות אדומים","שפופרת שחורה-אדומה","טבלייה אחת לכוס"]},
+ {id:"hydrocore",cat:"sport",name:"HydroCore",sub:"אלקטרוליטים",desc:"אלקטרוליטים לימים חמים ולאחר מאמץ.",flav:"לימון",color:"#1fb3c4",img:"hydro.jpg",price:45,badge:"חדש",featured:1,
+  lead:"אלקטרוליטים בכוס מים, לימים חמים, לאימונים ולאחרי מאמץ.",feat:["טעם לימון","שפופרת טורקיז","טבלייה אחת לכוס"]},
+ {id:"chronoglow",cat:"beauty",name:"ChronoGlow",sub:"אנטי-אייג׳ינג",desc:"משקה ערב עם נוגדי חמצון.",flav:"פירות יער",color:"#7b2a5c",img:"chrono.jpg",price:55,featured:1,
+  lead:"משקה ערב עם נוגדי חמצון, לסיום רגוע של היום.",feat:["טעם פירות יער","שפופרת סגולה","טבלייה אחת לכוס"]},
+ {id:"omnivital",cat:"daily",name:"OmniVital",sub:"מולטי-ויטמין",desc:"ויטמינים ומינרלים בכוס אחת על הבוקר.",flav:"תפוז",color:"#f28a2e",img:"omni.jpg",price:49,featured:1,
+  lead:"ויטמינים ומינרלים בכוס אחת על הבוקר, בטעם תפוז.",feat:["טעם תפוז","שפופרת כתומה","טבלייה אחת לכוס"]},
+ {id:"silkdrop",cat:"beauty",name:"SilkDrop",sub:"ביוטי",desc:"משקה יופי עדין לשגרת הטיפוח.",flav:"מלפפון ונענע",color:"#e9a1b6",img:"silk.jpg",price:52,
+  lead:"משקה יופי עדין בטעם מלפפון ונענע, לשגרת טיפוח מבפנים.",feat:["טעם מלפפון ונענע","שפופרת ורודה","טבלייה אחת לכוס"]},
+ {id:"bundle",cat:"bundle",name:"מארז הסדרה",sub:"5 שפופרות",desc:"שפופרת אחת מכל מוצר.",flav:"כל הטעמים",color:"#0e1f33",img:"banner.jpg",price:199,was:250,badge:"משתלם",noPacks:1,
+  lead:"רוצים לנסות הכול? המארז כולל שפופרת אחת מכל אחד מחמשת המוצרים.",feat:["AeroSpark · HydroCore · ChronoGlow · OmniVital · SilkDrop","5 שפופרות","חוסכים 51₪ לעומת קנייה בנפרד"]},
+];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const packPrice=(p,k)=>Math.round(p.price*k.n*(1-k.off));
+let filter="all", cart=[];
+try{cart=JSON.parse(localStorage.getItem("lt_cart")||"[]")}catch(e){}
+const saveCart=()=>{try{localStorage.setItem("lt_cart",JSON.stringify(cart))}catch(e){}};
+
+function card(p){
+  return `<article class="card">
+    <div class="ph" data-open="${p.id}">${p.badge?`<span class="badge">${p.badge}</span>`:""}<img src="img/${p.img}" alt="${p.name} ${p.sub}" loading="lazy"></div>
+    <h3 data-open="${p.id}"><span class="dot" style="background:${p.color}"></span>${p.name}</h3>
+    <div class="tag">${p.sub} · ${p.flav}</div>
+    <div class="desc">${p.desc}</div>
+    <div class="price">${p.price}₪${p.was?`<s>${p.was}₪</s>`:""}</div>
+    <button class="add" data-open="${p.id}">${p.noPacks?"לפרטים":"בחירת כמות"}</button>
+  </article>`;
+}
+function render(){
+  $("#featured").innerHTML=Object.entries(CATS).map(([k,v])=>{const ps=PRODUCTS.filter(p=>p.cat===k);
+    return `<a class="goal" href="#shop" data-cat="${k}"><div class="ph"><img src="img/${GOAL_IMG[k]}" alt="${v}" loading="lazy"></div><div><b>${v}</b><small>${ps.map(p=>p.name).join(" · ")}</small></div></a>`}).join("");
+  $("#chips").innerHTML=[["all","הכל"],...Object.entries(CATS)].map(([k,v])=>`<button class="chip ${k===filter?"on":""}" data-cat="${k}">${v}</button>`).join("");
+  $("#grid").innerHTML=PRODUCTS.filter(p=>filter==="all"||p.cat===filter).map(card).join("");
+}
+$("#fCats").innerHTML=Object.entries(CATS).map(([k,v])=>`<li><a href="#shop" data-cat="${k}">${v}</a></li>`).join("");
+
+/* cart */
+function renderCart(){
+  const n=cart.reduce((s,i)=>s+i.qty,0);
+  const c=$("#count");c.textContent=n;c.classList.toggle("on",n>0);$("#pvCount").textContent=n;
+  $("#lines").innerHTML=cart.length?cart.map((it,i)=>`<div class="line"><img src="img/${it.img}" alt="">
+    <div><h5>${esc(it.name)}</h5><small>${esc(it.pack)}</small>
+    <div class="qty"><button data-q="1" data-i="${i}">+</button><span>${it.qty}</span><button data-q="-1" data-i="${i}">−</button></div>
+    <a href="#" class="rm" data-rm="${i}">הסרה</a></div><b>${it.unit*it.qty}₪</b></div>`).join("")
+    :'<div class="empty">הסל ריק.<br><br><a href="#shop" class="view" id="startShop">להתחיל לקנות ←</a></div>';
+  $("#dFoot").style.display=cart.length?"grid":"none";
+  const sum=cart.reduce((s,i)=>s+i.unit*i.qty,0), ship=sum>=CONFIG.freeShip?0:CONFIG.shipFee;
+  $("#subtotal").textContent=(sum+ship)+"₪";
+  $("#shipNote").textContent=ship?`כולל משלוח ${ship}₪ · עוד ${CONFIG.freeShip-sum}₪ למשלוח חינם`:"משלוח חינם";
+  const items=cart.map(it=>`${it.name} ${it.pack} x${it.qty}`).join(", ");
+  const link=CONFIG.payLink.replace("{amount}",sum+ship).replace("{items}",encodeURIComponent(items));
+  $("#payBtn").href=link||"#"; $("#payBtn").dataset.ok=link?"1":"";
+  $("#payAmt").textContent="· "+(sum+ship)+"₪"; $("#payErr").textContent="";
+  saveCart();
+}
+
+/* product page */
+let cur=null, sel={};
+function showProduct(id){
+  const p=PRODUCTS.find(x=>x.id===id); if(!p){$("#pv").classList.remove("on");return}
+  cur=p; sel={pack:0,qty:1};
+  const imgs=p.id==="bundle"?["banner.jpg"]:[p.img,"banner.jpg"];
+  $("#pvMain").innerHTML=`
+    <div><div class="gal-main"><img id="galImg" src="img/${imgs[0]}" alt="${p.name}"></div>
+      ${imgs.length<2?"":`<div class="thumbs">${imgs.map((g,i)=>`<button class="${i?"":"on"}" data-g="${g}" aria-label="תמונה ${i+1}"><img src="img/${g}" alt=""></button>`).join("")}</div>`}</div>
+    <div><div class="crumb">חנות / ${CATS[p.cat]}</div><h1>${p.name}</h1><div class="sub-t">${p.sub} · טעם ${p.flav}</div>
+      <div class="price" id="pvPrice"></div>
+      <p class="lead">${p.lead}</p>
+      ${p.noPacks?"":`<div class="opt"><div class="opt-l">כמה שפופרות? <span>ככה יותר משתלם</span></div>
+        <div class="packs">${PACKS.map((k,i)=>`<button class="pack ${i?"":"on"}" data-pack="${i}"><b>${k.label}</b>${packPrice(p,k)}₪${k.off?`<em>${Math.round(k.off*100)}% הנחה</em>`:""}</button>`).join("")}</div></div>`}
+      <div class="buy"><div class="qty"><button data-pq="1" aria-label="עוד">+</button><span id="pvQty">1</span><button data-pq="-1" aria-label="פחות">−</button></div>
+        <button class="add" id="pvAdd">הוספה לסל</button></div>
+      <div class="perks"><div><b>משלוח חינם</b>מעל ${CONFIG.freeShip}₪</div><div><b>עד 25% הנחה</b>בחבילות</div><div><b>תשלום מאובטח</b>בכרטיס אשראי</div></div>
+      <details open><summary>פרטים</summary><p>${p.feat.join(" · ")}</p></details>
+      <details><summary>איך משתמשים</summary><p>מפילים טבלייה אחת לכוס של 200–250 מ״ל מים קרים, מחכים שהבעבוע ייגמר ושותים. יש לפעול לפי ההוראות שעל האריזה.</p></details>
+      <details id="faq-ship"><summary>משלוח</summary><p>${CONFIG.shipping}</p></details>
+      <details id="faq-pay"><summary>תשלום</summary><p>התשלום בכרטיס אשראי בלבד, בעמוד התשלום המאובטח של חברת הסליקה. פרטי הכרטיס לא עוברים דרכנו.</p></details>
+    </div>`;
+  $("#related").innerHTML=PRODUCTS.filter(x=>x.id!==id).slice(0,4).map(card).join("");
+  updPrice();
+  $("#pv").classList.add("on"); $("#pv").scrollTop=0; document.body.style.overflow="hidden";
+  document.title=p.name+" – Liquid tek";
+}
+const unit=()=>cur.noPacks?cur.price:packPrice(cur,PACKS[sel.pack]);
+function updPrice(){$("#pvPrice").innerHTML=(unit()*sel.qty)+"₪"+(cur.was?`<s>${cur.was*sel.qty}₪</s>`:"");}
+function addToCart(){
+  const pack=cur.noPacks?cur.sub:PACKS[sel.pack].label;
+  const ex=cart.find(i=>i.id===cur.id&&i.pack===pack);
+  if(ex)ex.qty+=sel.qty; else cart.push({id:cur.id,name:cur.name,img:cur.img,pack,qty:sel.qty,unit:unit()});
+  renderCart();
+  const b=$("#pvAdd");b.textContent="נוסף ✓";b.classList.add("done");setTimeout(()=>{b.textContent="הוספה לסל";b.classList.remove("done")},1300);
+  toast(cur.name+" נוסף לסל");
+}
+function route(){
+  const h=location.hash.slice(1);
+  if(h.startsWith("p-")) showProduct(h.slice(2));
+  else if($("#pv").classList.contains("on")){$("#pv").classList.remove("on");document.body.style.overflow="";document.title="Liquid tek | טבלייה אחת. כוס מים.";
+    if(h){const t=document.getElementById(h);if(t)t.scrollIntoView();}}
+}
+window.addEventListener("hashchange",route);
+function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("on"),1800)}
+const openCart=()=>{renderCart();document.body.classList.add("cart-open")};
+const closeCart=()=>document.body.classList.remove("cart-open");
+
+document.addEventListener("click",e=>{
+  const t=e.target;
+  const op=t.closest("[data-open]"); if(op){location.hash="p-"+op.dataset.open;return}
+  const g=t.closest("[data-g]"); if(g){$("#galImg").src="img/"+g.dataset.g;document.querySelectorAll(".thumbs button").forEach(b=>b.classList.toggle("on",b===g));return}
+  const pk=t.closest("[data-pack]"); if(pk){sel.pack=+pk.dataset.pack;document.querySelectorAll("[data-pack]").forEach(b=>b.classList.toggle("on",b===pk));updPrice();return}
+  const pq=t.closest("[data-pq]"); if(pq){sel.qty=Math.max(1,sel.qty+ +pq.dataset.pq);$("#pvQty").textContent=sel.qty;updPrice();return}
+  if(t.closest("#pvAdd")){addToCart();return}
+  const chip=t.closest("[data-cat]"); if(chip){filter=chip.dataset.cat;render();return}
+  const q=t.closest("[data-q]"); if(q){const it=cart[q.dataset.i];it.qty+= +q.dataset.q;if(it.qty<1)cart.splice(q.dataset.i,1);renderCart();return}
+  const rm=t.closest("[data-rm]"); if(rm){e.preventDefault();cart.splice(rm.dataset.rm,1);renderCart();return}
+  if(t.closest("#startShop")){closeCart();return}
+  if(t.closest("#payBtn")&&!$("#payBtn").dataset.ok){e.preventDefault();$("#payErr").textContent="התשלום באתר יופעל בקרוב.";return}
+});
+$("#cartBtn").onclick=openCart; $("#pvCart").onclick=openCart; $("#closeCart").onclick=closeCart; $("#veil").onclick=closeCart;
+$("#burger").onclick=()=>$("#mobileMenu").classList.toggle("on");
+document.querySelectorAll("#mobileMenu a").forEach(a=>a.onclick=()=>$("#mobileMenu").classList.remove("on"));
+document.querySelectorAll("[data-faq]").forEach(a=>a.onclick=ev=>{ev.preventDefault();location.hash="p-"+PRODUCTS[0].id;setTimeout(()=>{const d=document.getElementById(a.getAttribute("href").slice(1));if(d){d.open=true;d.scrollIntoView({block:"center"})}},50)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeCart();if($("#pv").classList.contains("on"))location.hash="shop"}});
+$("#igLink").href=CONFIG.instagram; $("#tkLink").href=CONFIG.tiktok;
+$("#yr").textContent=new Date().getFullYear();
+render(); renderCart(); route();
+}
+</script>
+</body>
+</html>
