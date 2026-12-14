@@ -61,8 +61,13 @@
   /* hero */
   .hero{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
   .hero-img{position:relative;background:radial-gradient(120% 80% at 50% 100%,#3a3531 0%,#1f1c1a 60%);overflow:hidden;padding:72px 56px;color:#fff}
-  .hero-img::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 50%);z-index:2;pointer-events:none}
+  .hero-img::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.15) 100%);z-index:2;pointer-events:none}
   .hero-img .txt{position:relative;z-index:3}
+  .collage{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:#111;z-index:0}
+  .collage img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.35),rgba(0,0,0,0) 40%);z-index:1}
+  .bcollage{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+  .bcollage img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
   .hero-img .eyebrow{color:#e6d3c4}
   .hero h1{font-size:66px;line-height:1.02;margin-bottom:24px;max-width:540px}
   .hero h1 em{font-style:normal;color:var(--accent)}
@@ -101,7 +106,7 @@
   .banner img{position:absolute;bottom:-6%;height:96%;width:auto;opacity:.9;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
   .banner .b1{right:-2%}.banner .b2{right:17%;height:80%;opacity:.55}
   .banner .b3{left:-2%}.banner .b4{left:17%;height:80%;opacity:.55}
-  .banner::after{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 50% 50%,rgba(42,38,34,.92),rgba(42,38,34,.2));z-index:1}
+  .banner::after{content:"";position:absolute;inset:0;background:rgba(25,22,20,.62);z-index:1}
   .swatch-row{position:relative;z-index:2;display:flex;gap:8px;margin-bottom:24px}
   .swatch-row i{width:18px;height:18px;border-radius:50%;border:2px solid rgba(255,255,255,.7)}
 
@@ -130,8 +135,8 @@
   .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
   .card{display:flex;flex-direction:column}
-  .card .im{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);aspect-ratio:1;overflow:hidden;margin-bottom:14px;cursor:pointer}
-  .card .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s,opacity .25s}
+  .card .im{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);aspect-ratio:4/5;overflow:hidden;margin-bottom:14px;cursor:pointer}
+  .card .im img{width:100%;height:100%;object-fit:cover;object-position:center 30%;transition:transform .4s,opacity .25s}
   .card:hover .im img{transform:scale(1.04)}
   .quick{position:absolute;bottom:12px;left:12px;right:12px;background:rgba(255,255,255,.95);border:none;border-radius:var(--radius-sm);padding:10px;font-size:14px;font-weight:600;opacity:0;transform:translateY(8px);transition:.25s}
   .card:hover .quick{opacity:1;transform:none}
@@ -161,7 +166,7 @@
   .facts b{display:block;font-size:34px;font-weight:700;letter-spacing:-.02em}
   .facts span{font-size:14px;color:var(--ink-2)}
   .story-img{background:radial-gradient(100% 70% at 50% 100%,#d9cfc3,#efe9e2);border-radius:var(--radius-lg);aspect-ratio:4/5;position:relative;overflow:hidden}
-  .story-img .ph{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:88%;width:auto;filter:drop-shadow(0 30px 30px rgba(60,40,20,.3))}
+  .story-img .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%}
   .story-img .loc{position:absolute;top:22px;right:22px;background:#fff;border-radius:var(--radius-md);padding:12px 16px;font-size:14px;color:var(--ink-2);z-index:2}
   .story-img .loc b{display:block;color:var(--ink);font-weight:600}
   .story-img .lg{position:absolute;bottom:22px;left:22px;width:78px;height:78px;border-radius:50%;background:#fff;border:3px solid #fff;z-index:2}
@@ -189,7 +194,7 @@
   .pm .box{position:relative;background:#fff;border-radius:var(--radius-xl);width:min(1040px,100%);max-height:calc(100vh - 48px);overflow:auto;display:grid;grid-template-columns:1.05fr 1fr;transform:translateY(16px);transition:transform .3s}
   .pm.open .box{transform:none}
   .pm .gal{background:var(--card);padding:22px;display:flex;flex-direction:column;gap:12px}
-  .pm .main{aspect-ratio:1;border-radius:var(--radius-lg);overflow:hidden;background:var(--card)}
+  .pm .main{aspect-ratio:4/5;max-height:70vh;margin:0 auto;width:100%;border-radius:var(--radius-lg);overflow:hidden;background:var(--card)}
   .pm .main img{width:100%;height:100%;object-fit:cover}
   .thumbs{display:flex;gap:10px}
   .thumbs button{width:70px;height:70px;border-radius:var(--radius-sm);overflow:hidden;border:1.5px solid var(--line);padding:0;background:var(--card)}
@@ -279,8 +284,7 @@
     .trust .wrap{grid-template-columns:1fr;gap:14px}
     .banner{min-height:380px}
     .banner .ttl{font-size:32px;letter-spacing:.3em}
-    .banner .b2,.banner .b4{display:none}
-    .banner img{height:70%;opacity:.5}
+    .bcollage{grid-template-columns:repeat(2,1fr)}
     .how,.story-grid{grid-template-columns:1fr;gap:40px}
     .grid{grid-template-columns:repeat(2,1fr);gap:18px}
     .sec-title,.story h2{font-size:28px}
@@ -330,12 +334,7 @@
       <h1>בגדים <em>עם מסר.</em></h1>
       <a href="#shop" class="btn white">לקנייה עכשיו</a>
     </div>
-    <div class="stage">
-      <img class="s1" src="img/faith-white-cut.webp" alt="">
-      <img class="s2" src="img/h26-black-cut.webp" alt="קפוצ'ון 26 שחור">
-      <img class="s3" src="img/flame-white-cut.webp" alt="">
-    </div>
-    <div class="floor"></div>
+    <div class="collage"><img src="img/faith-white.jpg" alt=""><img src="img/h26-black.jpg" alt="קפוצ'ון 26 שחור"><img src="img/flame-white.jpg" alt=""></div>
   </div>
   <div class="hero-side">
     <div class="top"><div><span class="eyebrow">הקולקציה שלנו</span><h2>הכי נמכרים השבוע</h2></div><a href="#shop">לכל המוצרים</a></div>
@@ -354,10 +353,7 @@
 <section id="collection" style="padding-bottom:0">
   <div class="wrap reveal">
     <div class="banner">
-      <img class="b1" src="img/dream-cream-cut.webp" alt="">
-      <img class="b2" src="img/dream-gray-cut.webp" alt="">
-      <img class="b3" src="img/dream-brown-cut.webp" alt="">
-      <img class="b4" src="img/dream-black-cut.webp" alt="">
+      <div class="bcollage"><img src="img/dream-cream.jpg" alt=""><img src="img/dream-black.jpg" alt=""><img src="img/dream-gray.jpg" alt=""><img src="img/dream-brown.jpg" alt=""></div>
       <div class="swatch-row"><i style="background:#ece4d3"></i><i style="background:#2b2c30"></i><i style="background:#a9a9a7"></i><i style="background:#5a4740"></i></div>
       <div class="ttl">DREAM &amp; BELIEVE</div>
       <div class="sub">קולקציית הקפוצ'ונים הרקומים, ב־4 צבעים</div>
@@ -422,7 +418,7 @@
     </div>
     <div class="story-img reveal">
       <div class="loc"><b>קניון הזהב, קומה 1</b>דוד סחרוב 21, ראשון לציון</div>
-      <img class="ph" src="img/dream-brown-cut.webp" alt="קפוצ'ון Dream and Believe חום">
+      <img class="ph" src="img/dream-brown.jpg" alt="קפוצ'ון Dream and Believe חום">
       <img class="lg" src="img/logo.jpg" alt="לוגו ANGELINO">
     </div>
   </div>
